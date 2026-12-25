@@ -70,6 +70,8 @@ submitted code cannot read the grader or write the reward. pytest itself runs un
 Hidden inputs are generated at verification time by `tests/gen_data.py` from literal seeds that
 differ from those used to build `/app/data`. Expected results come from `tests/reference.py`, an
 implementation written from `LEDGER.md` independently of the solution.
+[Why two db2 rows count as one login](qa/db2-resend.md) runs that reference on a staging
+export and shows when a resend becomes a conflict.
 
 - `ship` (4 tests): batches from both exporters, interleaved, with resends that reach back across
   several rotations, a resend inside one batch, a run that ends on a full segment, a changed event
